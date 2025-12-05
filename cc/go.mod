@@ -28,7 +28,7 @@ require (
 	github.com/patrickmn/go-cache v2.1.0+incompatible
 	github.com/prometheus/common v0.10.0
 	github.com/seldonio/seldon-core/operator v0.0.0-20210122151420-b881f99ebc1f
-	github.com/sirupsen/logrus v1.6.0
+	github.com/sirupsen/logrus v1.8.3
 	github.com/spf13/viper v1.7.0
 	github.com/tebeka/strftime v0.1.3 // indirect
 	golang.org/x/net v0.0.0-20201202161906-c7110b5ffcbb
